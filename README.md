@@ -1,1 +1,3 @@
 # Clase_5_Cultura
+## ¿ Que hace el código?
+El código realiza un análisis de datos aplicado a criptomonedas mediante técnicas de ciencia de datos y aprendizaje automático. Primero carga y limpia la base de datos, eliminando valores faltantes y atípicos. Luego transforma variables categóricas y normaliza los datos para mejorar el rendimiento de los modelos. Posteriormente clasifica las criptomonedas según su capitalización de mercado y entrena distintos modelos predictivos para comparar su precisión. Finalmente, genera gráficos y métricas que permiten evaluar el comportamiento de los datos y el desempeño de cada modelo utilizado.
